@@ -17,5 +17,5 @@ And to run that program:
 
 ### Project Structure:
 
-`echo`: Folder containing the reimplemented source code for echo command.
-`ls`: Folder containg the reimplemented source code for the ls command.
+- `echo`: Folder containing the reimplemented source code for echo command.
+- `ls`: Folder containg the reimplemented source code for the ls command.
