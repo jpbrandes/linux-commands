@@ -1,0 +1,20 @@
+# Linux-commands
+The goal of this project is to recreate some simple Linux commands in C for learning purposes. None of the code in this repository comes from the binaries of the original commands; the following code is simply reimplementations intended to help users become more familiar with C.
+
+## Compile a program
+
+To compile and run a program from the terminal, simply use the following command:
+
+```bash
+gcc programname.c -o programname
+```
+
+And to run that program:
+
+```bash
+./programname.exe
+```
+
+### Project Structure:
+
+`echo`: Folder containing the reimplemented source code for echo.

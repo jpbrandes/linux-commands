@@ -1,0 +1,5 @@
+# Removing useless files:
+
+/.vscode/
+*.exe
+*.txt
