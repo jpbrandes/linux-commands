@@ -1,5 +1,5 @@
 # Linux-commands
-The goal of this project is to recreate some simple Linux commands in C for learning purposes. None of the code in this repository comes from the binaries of the original commands; the following code is simply reimplementations intended to help users become more familiar with C.
+The goal of this project is to recreate some simple Linux commands in C for educational purposes. None of the code in this repository comes from the binaries of the original commands; the following code consists simply of reimplementations intended to help users become more familiar with the C language. Keep in mind that the goal is to reproduce the functionality, not to actually create the command from scratch.
 
 ## Compile a program
 
@@ -31,4 +31,4 @@ gdb ./programname.exe
 ### Project Structure:
 
 - `echo`: Folder containing the reimplemented source code for echo command.
-- `ls`: Folder containg the reimplemented source code for the ls command.
+- `pwd`: Folder containg the reimplemented source code for the pwd command.
