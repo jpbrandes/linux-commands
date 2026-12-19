@@ -31,4 +31,5 @@ gdb ./programname.exe
 ### Project Structure:
 
 - `echo`: Folder containing the reimplemented source code for echo command.
-- `pwd`: Folder containg the reimplemented source code for the pwd command.
+- `pwd`: Folder containing the reimplemented source code for the pwd command.
+- `ls`: Folder containing the reimplemented source code for the ls command.
