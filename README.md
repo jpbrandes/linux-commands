@@ -15,6 +15,19 @@ And to run that program:
 ./programname.exe
 ```
 
+## Compile with debugger
+If you want to use the debugger to find errors, just run the following commands:
+
+```bash
+gcc -g programname.c -o programname
+```
+
+And to run that program:
+
+```bash
+gdb ./programname.exe
+```
+
 ### Project Structure:
 
 - `echo`: Folder containing the reimplemented source code for echo command.
