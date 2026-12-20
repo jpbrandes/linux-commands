@@ -18,7 +18,7 @@ int main()
         printf("New directory: %s", new_directory);
         // bloco que compoem a mudança de diretório com a função do windows.
 
-    } else if (fgets(new_directory, MAX_PATH, stdin) == NULL){
+    } else if (fgets(new_directory, MAX_PATH, stdin) == NULL){ // Verificar se a função do windows do diretório não consegue se encaixar no null, aí pode ser usado para comparação
 
         printf("Invalid directory.\n");
 
