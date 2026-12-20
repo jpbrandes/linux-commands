@@ -35,3 +35,4 @@ gdb ./programname.exe
 - `echo`: Folder containing the reimplemented source code for echo command.
 - `pwd`: Folder containing the reimplemented source code for the pwd command.
 - `ls`: Folder containing the reimplemented source code for the ls command.
+- `cd`: Folder containing the reimplemented source code for the cd command. 
