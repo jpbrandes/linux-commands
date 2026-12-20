@@ -1,30 +1,37 @@
-// O segundo passo é achar alguma função em que eu possa conversar com o sistema operacional.
-
 #include <stdio.h>
 #include <windows.h>
+#include <direct.h>
+#include <stdlib.h>
+#include <errno.h>
 
-int main()
+int main( int argc, char *argv[] )
 {
-    char directory_path[MAX_PATH], new_directory[MAX_PATH], ch;
 
-    GetCurrentDirectory(MAX_PATH, directory_path);
+    char current_directory_path[MAX_PATH];
 
-    printf("The current directory is : %s\n", directory_path);
+    GetCurrentDirectory(MAX_PATH, current_directory_path);
 
-    printf("Type the desired directory: ");
+    printf("Current directory is -> %s\n", current_directory_path);
 
-    if (fgets(new_directory, MAX_PATH, stdin) != NULL){
+    if (_chdir(argv[1]))
+    {
+        switch (errno)
+        {
+            case ENOENT:
+            printf("Unable to locale directory -> %s\n", argv[1]);
+            break;
 
-        printf("New directory: %s", new_directory);
-        // bloco que compoem a mudança de diretório com a função do windows.
+            case EINVAL:
+            printf("Invalid buffer.\n");
+            break;
 
-    } else if (fgets(new_directory, MAX_PATH, stdin) == NULL){ // Verificar se a função do windows do diretório não consegue se encaixar no null, aí pode ser usado para comparação
-
-        printf("Invalid directory.\n");
-
+            default:
+            printf("Unkown error.\n");
+        }
     }
 
-    new_directory[strcspn(new_directory, "\n")] = '\0';
+    else 
+        system("dir *.exe");
 
     return 0;
 }
