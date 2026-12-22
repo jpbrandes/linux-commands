@@ -36,6 +36,7 @@ gdb ./programname.exe
 - `pwd`: Folder containing the reimplemented source code for the pwd command.
 - `ls`: Folder containing the reimplemented source code for the ls command.
 - `cd`: Folder containing the reimplemented source code for the cd command. 
-- `grep`: Folder containg the reimplemented source code for the grep command.
-- `mv`: Folder containg the reimplemented source code for the mv command. 
-- `cp`: Folder containg the reimplemented source code for the cp command.
+- `grep`: Folder containing the reimplemented source code for the grep command.
+- `mv`: Folder containing the reimplemented source code for the mv command. 
+- `cp`: Folder containing the reimplemented source code for the cp command.
+- `date`: Folder containing the reimplemented soure code for the date command.
