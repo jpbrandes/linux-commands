@@ -6,7 +6,8 @@
 int main()
 {
     FILE *file;
-    char directory_path_desired[MAX_PATH], current_directory_path[MAX_PATH];
+    char directory_path_desired[MAX_PATH], current_directory_path[MAX_PATH]; 
+    char source_file[MAX_PATH], dest_file[MAX_PATH];
 
     file = fopen("test.txt", "a+");
     if(file == NULL){
@@ -15,7 +16,7 @@ int main()
     }
 
     if(fclose(file) != 0){
-        printf("Error closing test.txt.\n", file);
+        printf("Error closing test.txt.\n");
         return 1;
     }
 
@@ -23,7 +24,19 @@ int main()
 
     printf("The current directory is : %s\n", current_directory_path);
 
-    // Just need a function to move that file, to another directory.
+    printf("Type the directory you want to move the file: ");
+    fgets(directory_path_desired, MAX_PATH, stdin);
+
+    directory_path_desired[strcspn(directory_path_desired, "\n")] = '\0';
+
+    snprintf(source_file, MAX_PATH, "%s\\test.txt", current_directory_path);
+    snprintf(dest_file, MAX_PATH, "%s\\test.txt", directory_path_desired);
+
+    if(MoveFile(source_file, dest_file)){
+        printf("File moved sucessfully.\n");
+    } else {
+        printf("Error moving file.\n");
+    }
 
     return 0;
 }
