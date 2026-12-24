@@ -39,3 +39,4 @@ gdb ./programname.exe
 - `grep`: Folder containg the reimplemented source code for the grep command.
 - `mv`: Folder containg the reimplemented source code for the mv command. 
 - `cp`: Folder containg the reimplemented source code for the cp command.
+- `touch`: Folder containg the reimplemented source code for the touch command.
