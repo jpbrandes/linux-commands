@@ -40,3 +40,4 @@ gdb ./programname.exe
 - `mv`: Folder containing the reimplemented source code for the mv command. 
 - `cp`: Folder containing the reimplemented source code for the cp command.
 - `date`: Folder containing the reimplemented soure code for the date command.
+- `touch`: Folder containing the reimplemented soure code for the touch command.
