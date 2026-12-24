@@ -41,3 +41,5 @@ gdb ./programname.exe
 - `cp`: Folder containing the reimplemented source code for the cp command.
 - `date`: Folder containing the reimplemented soure code for the date command.
 - `touch`: Folder containing the reimplemented soure code for the touch command.
+- `mkdir`: Folder containing the reimplemented soure code for the mkdir command.
+- `rmdir`: Folder containing the reimplemented soure code for the rmdir command.
