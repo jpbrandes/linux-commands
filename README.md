@@ -29,6 +29,31 @@ And to run that program:
 gdb ./programname.exe
 ```
 
+### Makefile 
+Using the Makefile is a good idea if you want to compile everything at once:
+
+```bash
+make           # Linux / macOS
+```
+```bash
+mingw32-make   # Windows
+```
+
+To compile a specific exercise:
+
+```bash
+make cd/cd.exe
+```
+
+To clean every .exe:
+
+```bash
+make clean           # Linux / macOS
+```
+```bash
+mingw32-make clean   # Windows
+```
+
 ### Project Structure:
 
 - `echo`: Folder containing the reimplemented source code for echo command.
