@@ -1,7 +1,7 @@
 # Linux-commands
 The goal of this project is to recreate some simple Linux commands in C for educational purposes. None of the code in this repository comes from the binaries of the original commands; the following code consists simply of reimplementations intended to help users become more familiar with the C language. Keep in mind that the goal is to reproduce the functionality, not to actually create the command from scratch.
 
-Since the code was developed in a Windows environment, it is not portable; it must be modified to run in Unix environments.
+There are versions of the code for Windows and Unix; the versions adapted for Unix have a `U` in their names. Some codes did not need to be rewritten. 
 
 ## Compile a program
 
